@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "appId": "com.gamelingo.mobile",
-  "latestVersion": "0.9.1",
-  "latestVersionCode": 28,
+  "latestVersion": "0.9.2",
+  "latestVersionCode": 29,
   "minimumSupportedVersionCode": 1,
-  "releaseDate": "2026-11-28",
-  "changelog": "إصلاح أخطاء: التنبيه اللي كان بيتعرض من مسار غلط في وضع اختيار التطبيق اتصلّح في الكود. الترجمة الأونلاين بقت بتبعت طلب واحد في المرة، ولما Gemini يقول استنى بتستنى المدة اللي بيحددها وبعدها بترجّع أحدث سطر لسه ظاهر بعدد محاولات محدود، والرد القديم ما بيغطّيش على سطر أحدث. شاشة التشخيص بتبيّن انتظار الترجمة وآخر خطأ للخدمة منفصلين عن التقاط الشاشة وقراءة الكلام. لسه ما اتجرّبش على موبايلك. الحجم حوالي 101 ميجا، حمّله على الواي فاي.",
-  "downloadUrl": "https://github.com/Deeper1deep/GameLingo-Updates/releases/download/v0.9.1/gamelingo-0.9.1.apk",
-  "sha256": "9f12bb5d22186991eb4c7cc8400f7e04a0c9386c7bd85567410f58e801c805b8",
+  "releaseDate": "2026-11-29",
+  "changelog": "لما الخدمة توقف مؤقتًا، الجمل المنتظرة بتتجمع وتتبعت مع بعض في طلب واحد بدل طلب لكل جملة. أي جملة ما اتترجمتش (زحمة أو انتظار طويل أو فشل) بيتحفظ أصلها في السجل مع السبب. دي تجربة: جودة ترجمة المجموعات وتقليل الوقفات لسه ما اتجربوش على الموبايل.",
+  "downloadUrl": "https://github.com/Deeper1deep/GameLingo-Updates/releases/download/v0.9.2/gamelingo-0.9.2.apk",
+  "sha256": "1ff1cc0af3894bbf2fc7d478ded6862e0514d32e86b3e12f7f521ef30848bd0e",
   "mandatoryUpdate": false,
-  "fileSizeBytes": 101157980
+  "fileSizeBytes": 101179720
 }
