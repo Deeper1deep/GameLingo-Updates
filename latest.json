@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "appId": "com.gamelingo.mobile",
-  "latestVersion": "0.9.6",
-  "latestVersionCode": 33,
+  "latestVersion": "0.9.7",
+  "latestVersionCode": 34,
   "minimumSupportedVersionCode": 1,
   "releaseDate": "2026-12-10",
-  "changelog": "إصلاح مهم: النموذج المحلي الكبير بقى يشتغل فعليًا بعد تنزيله بدل المحرك الصغير، فالترجمة المحلية مصرية طبيعية أكتر. فلترة الكريديتس والأسماء والتكرارات، مصطلحاتك بتتطبق محليًا، تشخيص أسباب السطور الضايعة وبروفايلات لكل لعبة، وقياس زمن كل محرك. لا حاجة لإعادة تنزيل النموذج.",
-  "downloadUrl": "https://github.com/Deeper1deep/GameLingo-Updates/releases/download/v0.9.6/gamelingo-0.9.6.apk",
-  "sha256": "63022d7ecab646c4e6733b7be19d500df2a53fee41c9e02866df394db16742f1",
+  "changelog": "الترجمة المحلية: السطور القصيرة بقت مصرية (إيه؟ بجد؟ هما متأخرين)، إصلاح تسرب الفصحى والتعابير الحرفية، تثبيت أسماء الشخصيات، فلترة الشظايا والتكرارات. لا حاجة لإعادة تنزيل النموذج.",
+  "downloadUrl": "https://github.com/Deeper1deep/GameLingo-Updates/releases/download/v0.9.7/gamelingo-0.9.7.apk",
+  "sha256": "44f088c9503bf8ac4d1fee7f12b2d1062e8f2fe11239586fe391a349f21477e6",
   "mandatoryUpdate": false,
-  "fileSizeBytes": 101350752
+  "fileSizeBytes": 101351868
 }
