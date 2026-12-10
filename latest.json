@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "appId": "com.gamelingo.mobile",
-  "latestVersion": "0.9.4",
-  "latestVersionCode": 31,
+  "latestVersion": "0.9.5",
+  "latestVersionCode": 32,
   "minimumSupportedVersionCode": 1,
   "releaseDate": "2026-12-10",
-  "changelog": "ترجمة أسرع وسطور سريعة أقل ضياعًا: تقليل تأخير التجميع، ترجمة محلية تلقائية عند فشل الاتصال بدل فقدان السطور، تحسين التقاط الحوار وتصحيحات OCR، وإصلاحات استقرار للصوت والعرض. لا حاجة لإعادة تنزيل النموذج المحلي.",
-  "downloadUrl": "https://github.com/Deeper1deep/GameLingo-Updates/releases/download/v0.9.4/gamelingo-0.9.4.apk",
-  "sha256": "2394b324840b577d8ab06d0461ea814608fea5d371f6eafa8b2f0386251a88ed",
+  "changelog": "ترجمة أونلاين أسرع للسطور السريعة، وترجمة محلية مصرية طبيعية أكتر: أمثلة مصرية وقاموس ألعاب وسياق بالترجمات السابقة وفحص جودة للنفي والأرقام والأسماء. لا حاجة لإعادة تنزيل النموذج المحلي.",
+  "downloadUrl": "https://github.com/Deeper1deep/GameLingo-Updates/releases/download/v0.9.5/gamelingo-0.9.5.apk",
+  "sha256": "928393a5e931b66179a812eb2a833b914b8647d21b2a4f235ce94ec39f241f8f",
   "mandatoryUpdate": false,
-  "fileSizeBytes": 101221449
+  "fileSizeBytes": 101238725
 }
