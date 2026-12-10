@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "appId": "com.gamelingo.mobile",
-  "latestVersion": "0.9.3",
-  "latestVersionCode": 30,
+  "latestVersion": "0.9.4",
+  "latestVersionCode": 31,
   "minimumSupportedVersionCode": 1,
-  "releaseDate": "2026-11-29",
-  "changelog": "تنظيم طلبات الترجمة تحت سقف واحد عشان الخدمة ترفض أقل. الجمل القصيرة الواضحة بتتلقط من أول قراءة. لو الجملة اختفت قبل ترجمتها بتظهر ترجمتها ثانيتين ونص لو مفيش جملة أحدث. ده كله تجربة ولسه ما اتجربش على الموبايل، وممكن الترجمة تتأخر وقت الزحمة.",
-  "downloadUrl": "https://github.com/Deeper1deep/GameLingo-Updates/releases/download/v0.9.3/gamelingo-0.9.3.apk",
-  "sha256": "5d81e03309d41bda032f1e81ddbf12c6d8023d17821d0e6b1d5c0e0a6c5eed46",
+  "releaseDate": "2026-12-10",
+  "changelog": "ترجمة أسرع وسطور سريعة أقل ضياعًا: تقليل تأخير التجميع، ترجمة محلية تلقائية عند فشل الاتصال بدل فقدان السطور، تحسين التقاط الحوار وتصحيحات OCR، وإصلاحات استقرار للصوت والعرض. لا حاجة لإعادة تنزيل النموذج المحلي.",
+  "downloadUrl": "https://github.com/Deeper1deep/GameLingo-Updates/releases/download/v0.9.4/gamelingo-0.9.4.apk",
+  "sha256": "2394b324840b577d8ab06d0461ea814608fea5d371f6eafa8b2f0386251a88ed",
   "mandatoryUpdate": false,
-  "fileSizeBytes": 101182344
+  "fileSizeBytes": 101221449
 }
